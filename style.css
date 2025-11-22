@@ -16,7 +16,6 @@ body {
   transition: background-color 500ms ease;
 }
 
-/* header */
 header {
   position: absolute;
   z-index: 999;
