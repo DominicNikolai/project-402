@@ -30,7 +30,6 @@ header {
   width: min(400px, 100%);
 }
 
-/* holidays */
 ul {
   list-style: none;
   width: 100%;
@@ -39,6 +38,7 @@ ul {
   perspective: 900px;
   transform-style: preserve-3d;
 }
+
 ul > li {
   position: absolute;
   left: 50%;
